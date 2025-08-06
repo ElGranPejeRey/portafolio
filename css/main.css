@@ -1,0 +1,94 @@
+body{
+    background: linear-gradient(90deg,rgba(14, 117, 158, 1) 0%, rgba(100, 87, 199, 1) 50%, rgba(165, 83, 237, 1) 100%);
+}
+
+.logo-nav img{
+    width: 35px;
+}
+
+.nav-vertical a{
+    margin: 15px 0px;
+    color: white;
+    border-radius: 10px;
+    transition: all .5s;
+}
+
+.nav-vertical .nav-link i{
+    font-size: 20px;
+}
+
+
+.nav-vertical a:hover{
+    background-color: white;
+    color: #212529;
+}
+
+/* contenido 1 */
+.img-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.img-content img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+}
+
+/* social */
+
+.nav-content{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.nav-content li{
+    margin: 20px;
+}
+
+.nav-content li i{
+    font-size: 40px;
+    color: white;
+    
+    
+}
+
+.nav-content li{
+    transition: all .6s ease;
+    
+}
+
+.nav-content li:hover{
+    transform: scale(1.5) rotate(360deg);
+}
+
+.nav-content li .git:hover{
+    color: #333;
+    text-shadow: 0 0 10px white;
+}
+
+.nav-content li .face:hover{
+    color: #0000ff;
+    text-shadow: 0 0 10px white;
+}
+
+.nav-content li .inst:hover{
+    color: #E1306C;
+    text-shadow: 0 0 10px white;
+}
+
+.nav-content li .dc:hover{
+    color: #5865f2;
+    text-shadow: 0 0 10px white;
+}
+
+.nav-content li .what:hover{
+    color: #64d448;
+    text-shadow: 0 0 10px white;
+}
